@@ -1,8 +1,72 @@
 {
   "start_date": "2026-04-22",
   "initial_capital": 200000,
-  "capital": 180356.1675815047,
-  "positions": {},
+  "capital": 20048.862794004708,
+  "positions": {
+    "3661": {
+      "entry": 4230.0,
+      "tp": 5576.0,
+      "sl": 3220.5,
+      "entry_date": "2026-12-02",
+      "shares": 5,
+      "day_count": 0,
+      "max_hold_days": 20
+    },
+    "2618": {
+      "entry": 47.9,
+      "tp": 57.92,
+      "sl": 40.385,
+      "entry_date": "2026-12-02",
+      "shares": 483,
+      "day_count": 0,
+      "max_hold_days": 20
+    },
+    "3044": {
+      "entry": 528.0,
+      "tp": 700.8,
+      "sl": 398.4,
+      "entry_date": "2026-12-02",
+      "shares": 43,
+      "day_count": 0,
+      "max_hold_days": 20
+    },
+    "6446": {
+      "entry": 1260.0,
+      "tp": 1631.0,
+      "sl": 981.75,
+      "entry_date": "2026-12-02",
+      "shares": 18,
+      "day_count": 0,
+      "max_hold_days": 20
+    },
+    "2412": {
+      "entry": 162.5,
+      "tp": 183.0,
+      "sl": 147.125,
+      "entry_date": "2026-12-02",
+      "shares": 144,
+      "day_count": 0,
+      "max_hold_days": 20
+    },
+    "1303": {
+      "entry": 267.0,
+      "tp": 368.6,
+      "sl": 190.8,
+      "entry_date": "2026-12-02",
+      "shares": 87,
+      "day_count": 0,
+      "max_hold_days": 20
+    },
+    "1216": {
+      "entry": 77.7,
+      "tp": 88.22,
+      "sl": 69.81,
+      "entry_date": "2026-12-02",
+      "shares": 304,
+      "day_count": 0,
+      "max_hold_days": 20
+    }
+  },
   "closed_trades": [
     {
       "ticker": "3037",
@@ -1480,6 +1544,13 @@
       "equity": 180356.0,
       "capital": 180356.0,
       "n_positions": 0,
+      "n_closed_today": 0
+    },
+    {
+      "date": "2026-12-02",
+      "equity": 175329.0,
+      "capital": 20049.0,
+      "n_positions": 7,
       "n_closed_today": 0
     }
   ],
@@ -3334,6 +3405,18 @@
         "2412",
         "1216",
         "2603"
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "tickers": [
+        "3661",
+        "2618",
+        "3044",
+        "6446",
+        "2412",
+        "1303",
+        "1216"
       ]
     }
   ]
